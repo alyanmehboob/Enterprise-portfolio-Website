@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NexaCore Solutions — Enterprise Technology Partner</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!--   NAVBAR   -->
+<nav>
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-center">
+      <a class="nav-brand" onclick="showPage('home')" style="cursor:pointer;">Nexa<span>Core</span></a>
+      <div class="d-flex align-items-center gap-1">
+        <a class="nav-link-custom active" id="nav-home"  onclick="showPage('home')">Home</a>
+        <a class="nav-link-custom"        id="nav-about" onclick="showPage('about')">About</a>
+        <a class="nav-link-custom nav-cta ms-2"          onclick="showPage('contact')">Get in Touch</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Toast Notification -->
+<div class="toast-success" id="toast">
+  <i class="bi bi-check-circle-fill"></i> Message sent successfully!
+</div>
+
+<!--  PAGE: HOME   -->
+<div class="page active" id="page-home">
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    <div class="container position-relative">
+      <div class="row align-items-center">
+
+        <!-- Left: Copy -->
+        <div class="col-lg-6">
+          <div class="hero-badge">
+            <i class="bi bi-lightning-charge-fill"></i>
+            Enterprise Technology Solutions
+          </div>
+          <h1>
+            Engineering the<br>
+            <em>Future</em> of Your<br>
+            Enterprise
+          </h1>
+          <p>We design and build scalable digital infrastructure — from custom web platforms to enterprise-grade backend systems — that empower organizations to move faster and smarter.</p>
+          <div class="d-flex flex-wrap gap-3">
+            <a class="btn-primary-custom" onclick="showPage('contact')">
+              Start a Project <i class="bi bi-arrow-right"></i>
+            </a>
+            <a class="btn-outline-custom" onclick="showPage('about')">
+              Our Story <i class="bi bi-play-circle"></i>
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <div class="stat-num">150+</div>
+              <div class="stat-label">Projects Delivered</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">98%</div>
+              <div class="stat-label">Client Retention</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">12+</div>
+              <div class="stat-label">Years Experience</div>
+            </div>
+          </div>
+        </div><!-- /col -->
+
+        <!-- Right: Dashboard Preview Card -->
+        <div class="col-lg-5 offset-lg-1 d-none d-lg-block">
+          <div class="hero-card">
+            <div class="dashboard-preview">
+              <div class="dash-header">
+                <span class="dash-title">Platform Overview</span>
+                <span class="dash-badge">● Live</span>
+              </div>
+              <div class="dash-metric">
+                <div class="dash-icon" style="background:rgba(200,169,110,0.15);">⚡</div>
+                <div class="dash-metric-text">
+                  <div class="dash-metric-val">99.9%</div>
+                  <div class="dash-metric-lbl">System Uptime</div>
+                </div>
+              </div>
+              <div class="dash-metric">
+                <div class="dash-icon" style="background:rgba(30,58,95,0.4);">📦</div>
+                <div class="dash-metric-text">
+                  <div class="dash-metric-val">2.4M+</div>
+                  <div class="dash-metric-lbl">API Requests / Day</div>
+                </div>
+              </div>
+              <div class="dash-metric">
+                <div class="dash-icon" style="background:rgba(16,185,129,0.15);">🚀</div>
+                <div class="dash-metric-text">
+                  <div class="dash-metric-val">48ms</div>
+                  <div class="dash-metric-lbl">Avg. Response Time</div>
+                </div>
+              </div>
+              <div class="dash-bar">
+                <div class="dash-bar-fill" style="width:84%;"></div>
+              </div>
+              <div style="display:flex;justify-content:space-between;margin-top:6px;">
+                <span style="font-size:0.7rem;color:rgba(255,255,255,0.35);">Performance Score</span>
+                <span style="font-size:0.7rem;color:var(--accent);font-weight:600;">84 / 100</span>
+              </div>
+            </div>
+          </div>
+        </div><!-- /col -->
+
+      </div><!-- /row -->
+    </div><!-- /container -->
+  </section>
+
+  <!-- Clients Strip -->
+  <div class="clients-strip">
+    <div class="container">
+      <div class="clients-label">Trusted by leading organizations</div>
+      <div class="client-logos">
+        <span class="client-logo">Meridian Corp</span>
+        <span class="client-logo">Atlas Financial</span>
+        <span class="client-logo">OrbisGroup</span>
+        <span class="client-logo">Helix Systems</span>
+        <span class="client-logo">Vantara Inc</span>
+        <span class="client-logo">Stratum Labs</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Services Section -->
+  <section class="section">
+    <div class="container">
+      <div class="row mb-5">
+        <div class="col-lg-6">
+          <span class="section-eyebrow">What We Do</span>
+          <h2 class="section-title">Full-Stack Enterprise<br>Capability</h2>
+        </div>
+        <div class="col-lg-5 offset-lg-1 d-flex align-items-end">
+          <p class="section-sub">From initial architecture to deployment and beyond — we cover every layer of the modern technology stack.</p>
+        </div>
+      </div>
+      <div class="row g-4">
+
+        <div class="col-md-6 col-lg-4 fade-in">
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-layers-fill"></i></div>
+            <h4>Web Application Development</h4>
+            <p>Robust, scalable web applications built on modern frameworks. From MVPs to enterprise portals with complex business logic.</p>
+            <div class="service-tags">
+              <span class="tag">Laravel</span>
+              <span class="tag">PHP</span>
+              <span class="tag">MySQL</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 fade-in">
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-phone-fill"></i></div>
+            <h4>Responsive Frontend Design</h4>
+            <p>Pixel-perfect, performance-optimized interfaces built with Bootstrap and modern CSS that delight users across all devices.</p>
+            <div class="service-tags">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">Bootstrap</span>
+              <span class="tag">JS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 fade-in">
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-database-fill-gear"></i></div>
+            <h4>Database Architecture</h4>
+            <p>Schema design, query optimization, and data migration strategies for high-volume MySQL databases requiring enterprise reliability.</p>
+            <div class="service-tags">
+              <span class="tag">MySQL</span>
+              <span class="tag">Query Opt.</span>
+              <span class="tag">Data Modeling</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 fade-in">
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-shield-lock-fill"></i></div>
+            <h4>API &amp; Microservices</h4>
+            <p>Secure, well-documented RESTful APIs and microservice architecture designed for scale, maintainability, and third-party integration.</p>
+            <div class="service-tags">
+              <span class="tag">REST API</span>
+              <span class="tag">Laravel</span>
+              <span class="tag">OAuth2</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 fade-in">
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-bar-chart-fill"></i></div>
+            <h4>Business Intelligence</h4>
+            <p>Custom dashboards, reporting pipelines, and analytics integrations that turn your raw data into strategic business insight.</p>
+            <div class="service-tags">
+              <span class="tag">Analytics</span>
+              <span class="tag">Dashboards</span>
+              <span class="tag">Reports</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 fade-in">
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-arrow-repeat"></i></div>
+            <h4>DevOps &amp; Deployment</h4>
+            <p>CI/CD pipelines, server configuration, and ongoing maintenance ensuring your platform stays fast, secure, and up-to-date.</p>
+            <div class="service-tags">
+              <span class="tag">CI/CD</span>
+              <span class="tag">Linux</span>
+              <span class="tag">Nginx</span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /row -->
+    </div><!-- /container -->
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- CTA Section -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-strip fade-in">
+        <span class="section-eyebrow">Let's Build Together</span>
+        <h2 class="section-title" style="font-size:2.4rem; margin-bottom:1rem;">
+          Ready to Transform<br>Your Digital Operations?
+        </h2>
+        <p style="color:rgba(255,255,255,0.55); max-width:480px; margin:0 auto 2.5rem; font-size:1rem; line-height:1.7;">
+          Get in touch with our engineering team. We'll analyze your requirements and propose the right solution.
+        </p>
+        <div class="d-flex gap-3 justify-content-center flex-wrap">
+          <a class="btn-primary-custom" onclick="showPage('contact')">
+            Schedule a Consultation <i class="bi bi-calendar-check"></i>
+          </a>
+          <a class="btn-outline-custom" onclick="showPage('about')">
+            Meet the Team <i class="bi bi-people"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /#page-home -->
+
+
+<!--   PAGE: ABOUT   -->
+<div class="page" id="page-about">
+
+  <!-- About Hero -->
+  <div class="about-hero">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-7">
+          <span class="section-eyebrow">Our Story</span>
+          <h1 style="font-size:clamp(2.5rem,5vw,4rem); font-weight:900; line-height:1.1; letter-spacing:-2px; margin-bottom:1.5rem;">
+            Engineering with<br>Purpose Since <em style="color:var(--accent);">2012</em>
+          </h1>
+          <p style="color:rgba(255,255,255,0.55); font-size:1.05rem; line-height:1.8; max-width:560px;">
+            NexaCore began as a two-person consultancy in Karachi with a singular conviction: that enterprises deserve software that truly fits their needs — not off-the-shelf compromises. Over a decade later, we've grown into a full-service technology firm trusted by businesses across three continents.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Timeline & Values -->
+  <section class="section" style="padding-top:3rem;">
+    <div class="container">
+      <div class="row g-5">
+
+        <!-- Timeline -->
+        <div class="col-lg-5 fade-in">
+          <span class="section-eyebrow">Journey</span>
+          <h3 class="section-title" style="font-size:1.8rem; margin-bottom:2rem;">A Decade of Growth</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-year">2012</div>
+              <div class="timeline-title">Founded in Karachi</div>
+              <div class="timeline-desc">Started with 2 engineers focused on PHP web development for local SMEs.</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2015</div>
+              <div class="timeline-title">Laravel Specialization</div>
+              <div class="timeline-desc">Adopted Laravel as our primary framework; grew team to 12 engineers.</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2018</div>
+              <div class="timeline-title">Enterprise Clients</div>
+              <div class="timeline-desc">Secured first Fortune-500 client. Expanded into database architecture and DevOps.</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2021</div>
+              <div class="timeline-title">International Expansion</div>
+              <div class="timeline-desc">Opened remote operations across UAE, UK &amp; Canada. 40+ team members.</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2024</div>
+              <div class="timeline-title">150+ Projects Milestone</div>
+              <div class="timeline-desc">Delivered 150th enterprise project. Launched dedicated BI &amp; analytics practice.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Values -->
+        <div class="col-lg-6 offset-lg-1 fade-in">
+          <span class="section-eyebrow">Our Values</span>
+          <h3 class="section-title" style="font-size:1.8rem; margin-bottom:2rem;">What Drives Us</h3>
+
+          <div class="value-item">
+            <span class="value-icon">🎯</span>
+            <div>
+              <h5>Precision Engineering</h5>
+              <p>We write code that's meant to last — clean, documented, and built to scale without rewrites.</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <span class="value-icon">🤝</span>
+            <div>
+              <h5>Client Partnership</h5>
+              <p>We embed into your team, not just deliver deliverables. Long-term relationships are our measure of success.</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <span class="value-icon">🔒</span>
+            <div>
+              <h5>Security-First</h5>
+              <p>Every system we build is architected with security at its core — not as an afterthought.</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <span class="value-icon">⚡</span>
+            <div>
+              <h5>Continuous Improvement</h5>
+              <p>We invest in learning, tooling, and process — so the work we deliver today is better than last year.</p>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /row -->
+
+      <!-- Team -->
+      <div style="margin-top:5rem;">
+        <div class="text-center mb-5">
+          <span class="section-eyebrow">The Team</span>
+          <h2 class="section-title">People Behind NexaCore</h2>
+        </div>
+        <div class="row g-4">
+
+          <div class="col-sm-6 col-lg-3 fade-in">
+            <div class="team-card">
+              <div class="team-avatar">AM</div>
+              <div class="team-name">Alyan Mehboob</div>
+              <div class="team-role">Founder &amp; CTO</div>
+              <div class="team-bio">Full-stack architect with 12+ years building enterprise Laravel &amp; PHP systems at scale.</div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-3 fade-in">
+            <div class="team-card">
+              <div class="team-avatar" style="background:linear-gradient(135deg,#1E3A5F,#2a4d7f);">SA</div>
+              <div class="team-name">Sara Anwar</div>
+              <div class="team-role">Head of Design</div>
+              <div class="team-bio">UI/UX lead specializing in enterprise-grade interfaces and design systems.</div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-3 fade-in">
+            <div class="team-card">
+              <div class="team-avatar" style="background:linear-gradient(135deg,#2d5a3d,#3d7a55);">RK</div>
+              <div class="team-name">Raza Khan</div>
+              <div class="team-role">Lead Backend Engineer</div>
+              <div class="team-bio">MySQL optimization expert and API architect. 8 years of high-throughput system design.</div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-3 fade-in">
+            <div class="team-card">
+              <div class="team-avatar" style="background:linear-gradient(135deg,#5a2d2d,#7a3d3d);">FJ</div>
+              <div class="team-name">Fatima Javed</div>
+              <div class="team-role">Project Director</div>
+              <div class="team-bio">Drives delivery excellence across all client engagements with methodical precision.</div>
+            </div>
+          </div>
+
+        </div><!-- /row team -->
+      </div>
+
+      <!-- Stats Bar -->
+      <div class="row mt-5 pt-4" style="border-top:1px solid rgba(255,255,255,0.07);">
+        <div class="col-6 col-md-3 text-center mb-4 fade-in">
+          <div class="stat-num">150+</div>
+          <div class="stat-label">Projects Delivered</div>
+        </div>
+        <div class="col-6 col-md-3 text-center mb-4 fade-in">
+          <div class="stat-num">40+</div>
+          <div class="stat-label">Team Members</div>
+        </div>
+        <div class="col-6 col-md-3 text-center mb-4 fade-in">
+          <div class="stat-num">3</div>
+          <div class="stat-label">Global Offices</div>
+        </div>
+        <div class="col-6 col-md-3 text-center mb-4 fade-in">
+          <div class="stat-num">12+</div>
+          <div class="stat-label">Years of Experience</div>
+        </div>
+      </div>
+
+    </div><!-- /container -->
+  </section>
+
+</div><!-- /#page-about -->
+
+
+<!-- ===================== PAGE: CONTACT ===================== -->
+<div class="page" id="page-contact">
+
+  <!-- Contact Hero -->
+  <div class="contact-hero">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-eyebrow">Get in Touch</span>
+        <h1 style="font-size:clamp(2.5rem,5vw,4rem); font-weight:900; letter-spacing:-2px; margin-bottom:1rem;">
+          Let's Start a<br><em style="color:var(--accent);">Conversation</em>
+        </h1>
+        <p style="color:rgba(255,255,255,0.5); font-size:1rem; max-width:480px; margin:0 auto; line-height:1.75;">
+          Tell us about your project and we'll get back to you within one business day with a tailored proposal.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Form + Info -->
+  <section class="section" style="padding-top:2rem;">
+    <div class="container">
+      <div class="row g-5">
+
+        <!-- Form -->
+        <div class="col-lg-7 fade-in">
+          <div class="contact-card">
+            <h3 style="font-size:1.4rem; font-weight:700; margin-bottom:0.5rem;">Send Us a Message</h3>
+            <p style="font-size:0.85rem; color:rgba(255,255,255,0.4); margin-bottom:2rem;">Fill out the form below and our team will respond promptly.</p>
+
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <label class="form-label">First Name</label>
+                <input type="text" class="form-control-custom" placeholder="e.g. John" id="fname">
+              </div>
+              <div class="col-sm-6">
+                <label class="form-label">Last Name</label>
+                <input type="text" class="form-control-custom" placeholder="e.g. Smith" id="lname">
+              </div>
+              <div class="col-12">
+                <label class="form-label">Email Address</label>
+                <input type="email" class="form-control-custom" placeholder="you@company.com" id="email">
+              </div>
+              <div class="col-sm-6">
+                <label class="form-label">Phone Number</label>
+                <input type="tel" class="form-control-custom" placeholder="+92 XXX XXXXXXX" id="phone">
+              </div>
+              <div class="col-sm-6">
+                <label class="form-label">Service Needed</label>
+                <select class="form-control-custom" id="service">
+                  <option value="">Select a service...</option>
+                  <option>Web Application Development</option>
+                  <option>Frontend Design</option>
+                  <option>Database Architecture</option>
+                  <option>API &amp; Microservices</option>
+                  <option>Business Intelligence</option>
+                  <option>DevOps &amp; Deployment</option>
+                  <option>Full Project Consultation</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label class="form-label">Budget Range</label>
+                <select class="form-control-custom" id="budget">
+                  <option value="">Select a range...</option>
+                  <option>Under $5,000</option>
+                  <option>$5,000 – $15,000</option>
+                  <option>$15,000 – $50,000</option>
+                  <option>$50,000 – $150,000</option>
+                  <option>$150,000+</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label class="form-label">Project Description</label>
+                <textarea class="form-control-custom" rows="5" placeholder="Describe your project, goals, and any technical requirements..." id="message" style="resize:vertical;"></textarea>
+              </div>
+              <div class="col-12 mt-2">
+                <button class="btn-primary-custom w-100 justify-content-center" onclick="submitForm()" style="font-size:1rem; padding:1rem;">
+                  Send Message <i class="bi bi-send-fill"></i>
+                </button>
+              </div>
+            </div><!-- /row g-3 -->
+          </div>
+        </div><!-- /col form -->
+
+        <!-- Contact Info -->
+        <div class="col-lg-5 fade-in">
+          <h3 style="font-size:1.2rem; font-weight:700; margin-bottom:1.5rem;">Direct Contact</h3>
+
+          <div class="contact-info-card">
+            <div class="contact-info-icon"><i class="bi bi-person-fill"></i></div>
+            <div>
+              <div class="contact-info-lbl">Lead Contact</div>
+              <div class="contact-info-val">Alyan Mehboob</div>
+              <div style="font-size:0.78rem; color:rgba(255,255,255,0.35); margin-top:2px;">Founder &amp; CTO</div>
+            </div>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="contact-info-icon"><i class="bi bi-envelope-fill"></i></div>
+            <div>
+              <div class="contact-info-lbl">Email</div>
+              <div class="contact-info-val">alyanmehboob.dev8@gmail.com</div>
+            </div>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="contact-info-icon"><i class="bi bi-telephone-fill"></i></div>
+            <div>
+              <div class="contact-info-lbl">Phone</div>
+              <div class="contact-info-val">+92 321 456 7890</div>
+            </div>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="contact-info-icon"><i class="bi bi-geo-alt-fill"></i></div>
+            <div>
+              <div class="contact-info-lbl">Headquarters</div>
+              <div class="contact-info-val">Karachi, Sindh, Pakistan</div>
+              <div style="font-size:0.78rem; color:rgba(255,255,255,0.35); margin-top:2px;">Mon – Fri, 9:00 AM – 6:00 PM PKT</div>
+            </div>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="contact-info-icon"><i class="bi bi-clock-fill"></i></div>
+            <div>
+              <div class="contact-info-lbl">Response Time</div>
+              <div class="contact-info-val">Within 1 Business Day</div>
+            </div>
+          </div>
+
+          <div class="map-placeholder">
+            <i class="bi bi-map"></i>
+            <span>Karachi, Pakistan</span>
+            <span style="font-size:0.75rem;">24.8607° N, 67.0011° E</span>
+          </div>
+        </div><!-- /col info -->
+
+      </div><!-- /row -->
+    </div><!-- /container -->
+  </section>
+
+</div><!-- /#page-contact -->
+
+
+  <!-- FOOTER   -->
+<footer>
+  <div class="container">
+    <div class="row g-4">
+
+      <div class="col-lg-4 mb-4 mb-lg-0">
+        <div class="footer-brand">Nexa<span>Core</span></div>
+        <div class="footer-tagline mb-3">Enterprise Technology Solutions</div>
+        <p style="font-size:0.82rem; color:rgba(255,255,255,0.35); line-height:1.7; max-width:280px;">
+          Building scalable, secure, and high-performance digital systems for forward-thinking enterprises.
+        </p>
+        <div class="mt-3">
+          <a class="social-link" href="#"><i class="bi bi-linkedin"></i></a>
+          <a class="social-link" href="#"><i class="bi bi-github"></i></a>
+          <a class="social-link" href="#"><i class="bi bi-twitter-x"></i></a>
+        </div>
+      </div>
+
+      <div class="col-6 col-lg-2 offset-lg-2">
+        <div class="footer-col-title">Company</div>
+        <ul class="footer-links">
+          <li><a onclick="showPage('home')">Home</a></li>
+          <li><a onclick="showPage('about')">About Us</a></li>
+          <li><a onclick="showPage('contact')">Contact</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+
+      <div class="col-6 col-lg-2">
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-links">
+          <li><a href="#">Web Development</a></li>
+          <li><a href="#">Laravel &amp; PHP</a></li>
+          <li><a href="#">Database Design</a></li>
+          <li><a href="#">API Development</a></li>
+          <li><a href="#">DevOps</a></li>
+        </ul>
+      </div>
+
+      <div class="col-6 col-lg-2">
+        <div class="footer-col-title">Contact</div>
+        <ul class="footer-links">
+          <li><a href="mailto:alyanmehboob.dev8@gmail.com">alyanmehboob.dev8@gmail.com</a></li>
+          <li><a href="tel:+923214567890">+92 321 456 7890</a></li>
+          <li><a href="#">Karachi, Pakistan</a></li>
+        </ul>
+      </div>
+
+    </div><!-- /row -->
+
+    <div class="footer-bottom d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <span style="font-size:0.78rem; color:rgba(255,255,255,0.25);">© 2024 NexaCore Solutions. All rights reserved.</span>
+      <span style="font-size:0.78rem; color:rgba(255,255,255,0.25);">Built with HTML · CSS · Bootstrap · JS · PHP · Laravel · MySQL</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap 5 JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Custom JavaScript -->
+<script src="main.js"></script>
+
+</body>
+</html>
